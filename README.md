@@ -78,6 +78,16 @@ Invalid input (an impossible date, a negative bed count, a main meter that reads
 the rooms) throws a `TypeError` or `RangeError` with a plain message, which the web pages
 show next to the form.
 
+## Chrome extension
+
+[`chrome-extension/`](chrome-extension) holds a small Manifest V3 extension with the two most used calculators
+(prorated rent, bill splitting) and a hostel finder for 16 Pakistani cities. Type `hostel` and a space in the address
+bar, then a city: `hostel girls lahore`. It requests no permissions and collects no data
+([privacy policy](https://houstel-pk.github.io/hostel-calculators/chrome-extension-privacy.html)).
+
+To try it: open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick the
+`chrome-extension` folder.
+
 ## Run the tests
 
 ```bash
