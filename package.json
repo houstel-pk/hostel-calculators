@@ -5,15 +5,36 @@
   "type": "module",
   "main": "src/hostel-calc.js",
   "exports": "./src/hostel-calc.js",
-  "files": ["src"],
+  "files": [
+    "src"
+  ],
   "scripts": {
     "test": "node --test test/*.test.js"
   },
-  "keywords": ["hostel", "rent", "prorated-rent", "bill-split", "electricity-bill", "occupancy", "break-even", "pakistan", "property-management", "student-housing"],
+  "keywords": [
+    "hostel",
+    "rent",
+    "prorated-rent",
+    "bill-split",
+    "electricity-bill",
+    "occupancy",
+    "break-even",
+    "pakistan",
+    "property-management",
+    "student-housing"
+  ],
   "homepage": "https://houstel-pk.github.io/hostel-calculators/",
-  "repository": { "type": "git", "url": "git+https://github.com/houstel-pk/hostel-calculators.git" },
-  "bugs": { "url": "https://github.com/houstel-pk/hostel-calculators/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/houstel-pk/houstel-pk.github.io.git",
+    "directory": "hostel-calculators"
+  },
+  "bugs": {
+    "url": "https://github.com/houstel-pk/houstel-pk.github.io/issues"
+  },
   "author": "Houstel.pk <hello@houstel.pk> (https://houstel.pk)",
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
